@@ -1,24 +1,14 @@
 # grok-actor
 
-Switchable **actor / personality / tonality** presets for Grok Build.
+Use `/actor` in Grok Build to switch the agent’s tone, delivery and intensity. The setting applies to text replies.
 
-**Not** the Grok voice-chat feature. This plugin only changes how the agent *acts* (persona, delivery, intensity).
-
-## Why this exists
-
-Grok already has:
-
-- **Project rules** (`AGENTS.md` / `Claude.md`) — powerful but sticky and hard to A/B
-- **Subagent personas** (`/personas`) — great for children, not the main session
-- **Skills** — on-demand, not always sticky
-
-`grok-actor` makes voice a first-class, testable plugin surface:
+## How presets work
 
 1. **Presets** in `presets/*.md`
 2. **Active state** in plugin data + `~/.grok/rules/grok-actor-active.md`
 3. **Hooks** re-inject on SessionStart / UserPromptSubmit
 4. **Subagent persona** mirror at `~/.grok/personas/grok-actor-active.toml`
-5. **`grok plugin validate` + unit tests** so changes stay honest
+5. **Validation** with `grok plugin validate` and unit tests
 
 ## Install
 
